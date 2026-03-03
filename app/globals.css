@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink text-sand antialiased;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(57, 255, 189, 0.2);
+}
+
+.section-title {
+  @apply text-xs uppercase tracking-[0.35em] text-glow/70;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-slate/70 p-6 shadow-soft;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full border border-white/10 px-6 py-3 text-sm font-semibold transition;
+}
+
+.btn-primary {
+  @apply bg-glow/90 text-ink shadow-glow hover:bg-glow;
+}
+
+.btn-ghost {
+  @apply text-sand hover:border-glow/40 hover:text-glow;
+}
